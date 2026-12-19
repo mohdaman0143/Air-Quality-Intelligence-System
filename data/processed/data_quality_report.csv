@@ -1,0 +1,8 @@
+cleaning_step,removed_rows,remaining_rows
+Missing essential values,14,51799
+Non-PM2.5 measurements,0,51799
+Unsupported measurement units,0,51799
+Negative PM2.5 readings,4,51795
+Insufficient data coverage,6298,45497
+Flagged measurements,718,44779
+Duplicate records,0,44779

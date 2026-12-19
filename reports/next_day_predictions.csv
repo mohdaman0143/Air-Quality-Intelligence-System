@@ -1,0 +1,96 @@
+station_id,city,last_observed_date,prediction_date,last_observed_pm25,predicted_pm25,baseline_prediction,predicted_change,concentration_band,model_name,unit,data_age_days,forecast_status,station_name,latitude,longitude
+227931,Agra,2026-11-27,2026-11-28,53.2,59.73,53.2,6.53,30-60,Random Forest,µg/m³,22,Historical-date prediction,"Sector-3B Avas Vikas Colony, Agra - UPPCB",27.19412,77.96236999999999
+228352,Agra,2026-11-30,2026-12-01,49.1,54.87,49.1,5.77,30-60,Random Forest,µg/m³,19,Historical-date prediction,"Shastripuram, Agra - UPPCB",27.198620000000002,77.92066
+227535,Agra,2026-09-17,2026-09-18,54.4,54.01,54.4,-0.39,30-60,Random Forest,µg/m³,93,Historical-date prediction,"Manoharpur, Agra - UPPCB",27.237109999999998,78.01935999999999
+234997,Agra,2026-11-24,2026-11-25,42.9,49.74,42.9,6.84,30-60,Random Forest,µg/m³,25,Historical-date prediction,"Dharmapuri, Agra - UPPCB",27.169338,78.03582
+860,Agra,2026-10-17,2026-10-18,36.2,42.72,36.2,6.52,30-60,Random Forest,µg/m³,63,Historical-date prediction,"Sanjay Palace, Agra - UPPCB",27.19865833,78.00598056
+278159,Agra,2026-11-23,2026-11-24,30.3,33.63,30.3,3.33,30-60,Random Forest,µg/m³,26,Historical-date prediction,"Rohta, Agra - UPPCB",27.106972,78.000111
+6551511,Delhi,2026-11-16,2026-11-17,220.0,257.9,220.0,37.9,Above 120,Random Forest,µg/m³,33,Historical-date prediction,"Sector-26, Noida",28.57957,77.33481
+8118,Delhi,2026-11-07,2026-11-08,281.0,253.94,281.0,-27.06,Above 120,Random Forest,µg/m³,42,Historical-date prediction,New Delhi,28.63576,77.22445
+6254594,Delhi,2026-11-30,2026-12-01,168.0,253.66,168.0,85.66,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Talkatora Garden, Delhi - DPCC",28.62181,77.1944633
+6125489,Delhi,2026-11-30,2026-12-01,166.0,252.21,166.0,86.21,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Uptitude Cloud Pvt Ltd - Sector 62, GGN",28.40240847053802,77.08477464826682
+6105800,Delhi,2026-11-30,2026-12-01,299.0,212.23,299.0,-86.77,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Sector 1, Noida extension",28.583491,77.431714
+2860223,Delhi,2026-11-30,2026-12-01,279.0,210.77,279.0,-68.23,Above 120,Random Forest,µg/m³,19,Historical-date prediction,GK1 (Oberoi Terrace),28.5500047,77.2431058
+6145551,Delhi,2026-11-30,2026-12-01,256.0,208.35,256.0,-47.65,Above 120,Random Forest,µg/m³,19,Historical-date prediction,Anand Lok,28.5587,77.21886
+6299678,Delhi,2026-11-27,2026-11-28,227.0,199.85,227.0,-27.15,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Ved Vihar-Loni, Ghaziabad - UPPCB",28.739153,77.273668
+5586,Delhi,2026-11-30,2026-12-01,239.0,194.24,239.0,-44.76,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Sirifort, Delhi - CPCB",28.5504249,77.2159377
+4712609,Delhi,2026-11-30,2026-12-01,222.0,192.61,222.0,-29.39,Above 120,Random Forest,µg/m³,19,Historical-date prediction,Air Check,28.623056,77.234167
+8235,Delhi,2026-11-19,2026-11-20,173.0,188.28,173.0,15.28,Above 120,Random Forest,µg/m³,30,Historical-date prediction,"Jahangirpuri, Delhi - DPCC",28.73282,77.170633
+5627,Delhi,2026-11-27,2026-11-28,163.0,186.81,163.0,23.81,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"CRRI Mathura Road, New Delhi - IMD",28.5512005,77.2735737
+10485,Delhi,2026-11-27,2026-11-28,127.0,175.97,127.0,48.97,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Narela, Delhi - DPCC",28.822836,77.101981
+6938,Delhi,2026-11-30,2026-12-01,157.0,171.63,157.0,14.63,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Vivek Vihar, Delhi - DPCC",28.672342,77.31526
+50,Delhi,2026-11-30,2026-12-01,194.0,170.58,194.0,-23.42,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Punjabi Bagh, Delhi - DPCC",28.674045,77.131023
+5626,Delhi,2026-11-27,2026-11-28,165.0,170.36,165.0,5.36,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"DTU, New Delhi - CPCB",28.7500499,77.1112615
+8472,Delhi,2026-11-27,2026-11-28,146.0,169.53,146.0,23.53,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Bawana, Delhi - DPCC",28.7762,77.051074
+6551848,Delhi,2026-11-17,2026-11-18,158.0,167.98,158.0,9.98,Above 120,Random Forest,µg/m³,32,Historical-date prediction,A-Block Sector 51 NOIDA,28.575192163383132,77.3588970139366
+4663956,Delhi,2026-11-30,2026-12-01,185.0,167.73,185.0,-17.27,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Santushti Apartments, Vasant Kunj",28.5266,77.1493
+6986,Delhi,2026-11-27,2026-11-28,185.0,164.59,185.0,-20.41,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Knowledge Park - V, Greater Noida - UPPCB",28.557054,77.453663
+5541,Delhi,2026-11-27,2026-11-28,150.0,162.27,150.0,12.27,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Burari Crossing, New Delhi - IMD",28.7256504,77.2011573
+5570,Delhi,2026-11-19,2026-11-20,157.0,162.12,157.0,5.12,Above 120,Random Forest,µg/m³,30,Historical-date prediction,"Aya Nagar, New Delhi - IMD",28.474261,77.131606
+5616,Delhi,2026-11-27,2026-11-28,138.0,161.5,138.0,23.5,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Sector - 62, Noida, UP - IMD",28.6245479,77.3577104
+10831,Delhi,2026-11-30,2026-12-01,155.0,161.01,155.0,6.01,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Rohini, Delhi - DPCC",28.732528,77.11992
+5598,Delhi,2026-11-27,2026-11-28,148.0,159.44,148.0,11.44,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Sector - 125, Noida, UP - UPPCB",28.5447608,77.3231257
+10820,Delhi,2026-11-27,2026-11-28,189.0,157.04,189.0,-31.96,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Sector 30, Faridabad - HSPCB",28.4417,77.3217
+11603,Delhi,2026-11-27,2026-11-28,131.0,152.0,131.0,21.0,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"Chandni Chowk, Delhi - IITM",28.656756,77.227234
+6254665,Delhi,2026-11-24,2026-11-25,126.0,151.15,126.0,25.15,Above 120,Random Forest,µg/m³,25,Historical-date prediction,"Commonwealth Sports Complex, Delhi - DPCC",28.615828,77.271992
+8239,Delhi,2026-11-30,2026-12-01,123.0,150.67,123.0,27.67,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Okhla Phase-2, Delhi - DPCC",28.530785,77.271255
+10900,Delhi,2026-11-29,2026-11-30,132.0,145.0,132.0,13.0,Above 120,Random Forest,µg/m³,20,Historical-date prediction,"Teri Gram, Gurugram - HSPCB",28.4275,77.1465
+6356,Delhi,2026-11-30,2026-12-01,125.0,143.26,125.0,18.26,Above 120,Random Forest,µg/m³,19,Historical-date prediction,"Pusa, Delhi - DPCC",28.639645,77.146262
+11607,Delhi,2025-12-11,2025-12-12,111.0,125.85,111.0,14.85,Above 120,Random Forest,µg/m³,373,Historical-date prediction,"Lodhi Road, Delhi - IITM",28.588333,77.221667
+6929,Delhi,2026-11-19,2026-11-20,111.0,122.81,111.0,11.81,Above 120,Random Forest,µg/m³,30,Historical-date prediction,"Major Dhyan Chand National Stadium, Delhi - DPCC",28.611281,77.237738
+6254663,Delhi,2026-11-27,2026-11-28,112.0,121.98,112.0,9.98,Above 120,Random Forest,µg/m³,22,Historical-date prediction,"JNU, Delhi - DPCC",28.540721,77.168544
+6924,Delhi,2026-10-17,2026-10-18,111.0,119.91,111.0,8.91,90-120,Random Forest,µg/m³,63,Historical-date prediction,"Indirapuram, Ghaziabad - UPPCB",28.646233,77.358075
+235,Delhi,2026-11-27,2026-11-28,102.0,119.04,102.0,17.04,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Anand Vihar, New Delhi - DPCC",28.646835,77.316032
+7005,Delhi,2026-11-27,2026-11-28,118.0,117.56,118.0,-0.44,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Loni, Ghaziabad - UPPCB",28.757294,77.278792
+5665,Delhi,2026-11-30,2026-12-01,116.0,117.2,116.0,1.2,90-120,Random Forest,µg/m³,19,Historical-date prediction,"Vasundhara, Ghaziabad - UPPCB",28.6603346,77.3572563
+6960,Delhi,2026-11-23,2026-11-24,109.0,116.81,109.0,7.81,90-120,Random Forest,µg/m³,26,Historical-date prediction,"Patparganj, Delhi - DPCC",28.623748,77.287205
+8365,Delhi,2026-11-26,2026-11-27,105.0,114.86,105.0,9.86,90-120,Random Forest,µg/m³,23,Historical-date prediction,"Nehru Nagar, Delhi - DPCC",28.56789,77.250515
+10486,Delhi,2026-11-27,2026-11-28,108.0,114.81,108.0,6.81,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Mundka, Delhi - DPCC",28.684678,77.076574
+8475,Delhi,2026-11-30,2026-12-01,116.0,114.71,116.0,-1.29,90-120,Random Forest,µg/m³,19,Historical-date prediction,"Sonia Vihar, Delhi - DPCC",28.710508,77.249485
+5404,Delhi,2026-10-17,2026-10-18,104.0,110.69,104.0,6.69,90-120,Random Forest,µg/m³,63,Historical-date prediction,"Pusa, Delhi - IMD",28.639645,77.146263
+6299494,Delhi,2026-11-29,2026-11-30,113.0,110.19,113.0,-2.81,90-120,Random Forest,µg/m³,20,Historical-date prediction,"Prashant Garden, Khora - UPPCB",28.61119,77.34206
+6932,Delhi,2026-11-27,2026-11-28,115.0,110.17,115.0,-4.83,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Alipur, Delhi - DPCC",28.815329,77.15301
+6988,Delhi,2026-11-30,2026-12-01,113.0,108.38,113.0,-4.62,90-120,Random Forest,µg/m³,19,Historical-date prediction,"Sector-116, Noida - UPPCB",28.56923,77.393848
+10825,Delhi,2026-11-30,2026-12-01,98.2,107.84,98.2,9.64,90-120,Random Forest,µg/m³,19,Historical-date prediction,"Sector-51, Gurugram - HSPCB",28.4227,77.0667
+8917,Delhi,2026-11-25,2026-11-26,95.6,106.7,95.6,11.1,90-120,Random Forest,µg/m³,24,Historical-date prediction,"Ashok Vihar, Delhi - DPCC",28.695381,77.181665
+6931,Delhi,2026-11-27,2026-11-28,101.0,105.09,101.0,4.09,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Dwarka-Sector 8, Delhi - DPCC",28.5710274,77.0719006
+301,Delhi,2026-11-25,2026-11-26,97.2,104.73,97.2,7.53,90-120,Random Forest,µg/m³,24,Historical-date prediction,"Vikas Sadan, Gurugram - HSPCB",28.4501238,77.0263051
+10908,Delhi,2026-11-27,2026-11-28,110.0,104.24,110.0,-5.76,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Sector 11, Faridabad - HSPCB",28.376058,77.315741
+6936,Delhi,2026-11-27,2026-11-28,105.0,102.66,105.0,-2.34,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Arya Nagar, Bahadurgarh - HSPCB",28.6701,76.9254
+10921,Delhi,2026-11-27,2026-11-28,86.2,102.26,86.2,16.06,90-120,Random Forest,µg/m³,22,Historical-date prediction,"NISE Gwal Pahari, Gurugram - IMD",28.422681,77.148944
+6934,Delhi,2026-11-27,2026-11-28,90.5,101.5,90.5,11.0,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Dr. Karni Singh Shooting Range, Delhi - DPCC",28.498571,77.26484
+10484,Delhi,2026-11-30,2026-12-01,106.0,97.61,106.0,-8.39,90-120,Random Forest,µg/m³,19,Historical-date prediction,"Sri Aurobindo Marg, Delhi - DPCC",28.531346,77.190156
+6957,Delhi,2026-11-27,2026-11-28,92.3,96.98,92.3,4.68,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Jawaharlal Nehru Stadium, Delhi - DPCC",28.58028,77.233829
+10919,Delhi,2026-11-27,2026-11-28,105.0,88.68,105.0,-16.32,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Sanjay Nagar, Ghaziabad - UPPCB",28.685382,77.453839
+5650,Delhi,2026-11-27,2026-11-28,109.0,87.53,109.0,-21.47,60-90,Random Forest,µg/m³,22,Historical-date prediction,"IGI Airport (T3), Delhi - IMD",28.5627763,77.1180053
+6311324,Delhi,2026-11-27,2026-11-28,104.0,86.64,104.0,-17.36,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Govindpuram, Ghaziabad - UPPCB",28.694528,77.494705
+5610,Delhi,2026-10-17,2026-10-18,93.2,85.62,93.2,-7.58,60-90,Random Forest,µg/m³,63,Historical-date prediction,"North Campus, DU, Delhi - IMD",28.6573814,77.1585447
+6980,Delhi,2026-11-22,2026-11-23,68.0,84.81,68.0,16.81,60-90,Random Forest,µg/m³,27,Historical-date prediction,"Sector-1, Noida - UPPCB",28.589247,77.321962
+6254664,Delhi,2026-10-17,2026-10-18,70.4,83.09,70.4,12.69,60-90,Random Forest,µg/m³,63,Historical-date prediction,"NSUT Jaffarpur, Delhi - DPCC",28.594004,76.909423
+6358,Delhi,2026-11-27,2026-11-28,77.9,79.34,77.9,1.44,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Mandir Marg, New Delhi - DPCC",28.636429,77.201067
+6257818,Delhi,2026-11-20,2026-11-21,73.7,78.97,73.7,5.27,60-90,Random Forest,µg/m³,29,Historical-date prediction,"Cantonment Area, Delhi - DPCC",28.594169,77.1251
+10488,Delhi,2026-11-27,2026-11-28,71.6,78.32,71.6,6.72,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Najafgarh, Delhi - DPCC",28.570173,76.933762
+5630,Delhi,2026-10-17,2026-10-18,80.7,77.45,80.7,-3.25,60-90,Random Forest,µg/m³,63,Historical-date prediction,"Shadipur, Delhi - CPCB",28.6514781,77.1473105
+5634,Delhi,2026-11-27,2026-11-28,73.3,77.21,73.3,3.91,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Lodhi Road, New Delhi - IMD",28.5918245,77.2273074
+6254666,Delhi,2026-11-19,2026-11-20,96.6,74.62,96.6,-21.98,60-90,Random Forest,µg/m³,30,Historical-date prediction,"IGNOU_Maidan Garhi, Delhi - DPCC",28.493624,77.201159
+8915,Delhi,2026-10-17,2026-10-18,75.4,74.24,75.4,-1.16,60-90,Random Forest,µg/m³,63,Historical-date prediction,"Wazirpur, Delhi - DPCC",28.699793,77.165453
+6119272,Delhi,2026-03-25,2026-03-26,82.1,70.33,82.1,-11.77,60-90,Random Forest,µg/m³,269,Historical-date prediction,"Sector - 5, Vasundhara, Ghaziabad, Uttar Pradesh ",28.658398,77.3780531
+6359,Delhi,2026-10-01,2026-10-02,88.6,66.62,88.6,-21.98,60-90,Random Forest,µg/m³,79,Historical-date prediction,"IHBAS, Dilshad Garden,New Delhi - CPCB",28.6811736,77.3025234
+17,Delhi,2026-10-01,2026-10-02,81.4,61.57,81.4,-19.83,60-90,Random Forest,µg/m³,79,Historical-date prediction,"R K Puram, Delhi - DPCC",28.563262,77.186937
+3409496,Delhi,2026-06-12,2026-06-13,54.0,55.86,54.0,1.86,30-60,Random Forest,µg/m³,190,Historical-date prediction,"New Moti Bagh, Delhi - MHUA",28.57834,77.184
+10920,Delhi,2026-11-21,2026-11-22,30.3,46.39,30.3,16.09,30-60,Random Forest,µg/m³,28,Historical-date prediction,"New Industrial Town, Faridabad - HSPCB",28.39072,77.30059
+5613,Delhi,2026-09-28,2026-09-29,25.9,30.61,25.9,4.71,30-60,Random Forest,µg/m³,82,Historical-date prediction,"ITO, New Delhi - CPCB",28.628624,77.24106
+5622,Delhi,2026-09-25,2026-09-26,15.6,20.02,15.6,4.42,0-30,Random Forest,µg/m³,85,Historical-date prediction,"NSIT Dwarka, Delhi - CPCB",28.60909,77.0325413
+3409433,Jaipur,2026-11-27,2026-11-28,76.1,68.51,76.1,-7.59,60-90,Random Forest,µg/m³,22,Historical-date prediction,"RIICO Sitapura, Jaipur - RSPCB",26.786682,75.827928
+3409432,Jaipur,2026-11-27,2026-11-28,61.0,63.34,61.0,2.34,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Sector-2 Murlipura, Jaipur - RSPCB",26.960669,75.771817
+5635,Jaipur,2026-11-27,2026-11-28,63.5,60.16,63.5,-3.34,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Adarsh Nagar, Jaipur - RSPCB",26.902909,75.836858
+5633,Jaipur,2026-11-27,2026-11-28,54.0,56.96,54.0,2.96,30-60,Random Forest,µg/m³,22,Historical-date prediction,"Police Commissionerate, Jaipur - RSPCB",26.9164092,75.7994901
+5612,Jaipur,2026-10-01,2026-10-02,54.6,51.52,54.6,-3.08,30-60,Random Forest,µg/m³,79,Historical-date prediction,"Shastri Nagar, Jaipur - RSPCB",26.9502929,75.730943
+3409430,Jaipur,2026-08-03,2026-08-04,13.0,17.28,13.0,4.28,0-30,Random Forest,µg/m³,138,Historical-date prediction,"Mansarovar Sector-12, Jaipur - RSPCB",26.843698,75.766894
+2456,Lucknow,2026-11-29,2026-11-30,138.0,141.7,138.0,3.7,Above 120,Random Forest,µg/m³,20,Historical-date prediction,"Talkatora District Industries Center, Lucknow - CPCB",26.83399722,80.8917361
+3409318,Lucknow,2026-11-27,2026-11-28,111.0,109.16,111.0,-1.84,90-120,Random Forest,µg/m³,22,Historical-date prediction,"Central School, Lucknow - CPCB",26.8821003,80.9302753
+5659,Lucknow,2026-11-27,2026-11-28,63.8,70.71,63.8,6.91,60-90,Random Forest,µg/m³,22,Historical-date prediction,"Lalbagh, Lucknow - CPCB",26.8458805,80.9365541
+7140,Lucknow,2026-11-26,2026-11-27,57.6,60.08,57.6,2.48,60-90,Random Forest,µg/m³,23,Historical-date prediction,"Gomti Nagar, Lucknow - UPPCB",26.86812,81.005119
+229404,Lucknow,2026-11-21,2026-11-22,20.5,36.5,20.5,16.0,30-60,Random Forest,µg/m³,28,Historical-date prediction,"Kukrail Picnic Spot-1, Lucknow - UPPCB",26.90723,80.98579000000001
+227386,Lucknow,2026-11-22,2026-11-23,19.6,34.2,19.6,14.6,30-60,Random Forest,µg/m³,27,Historical-date prediction,"B R Ambedkar University, Lucknow - UPPCB",26.766433000000003,80.927299
+233414,Mathura,2026-11-27,2026-11-28,47.0,49.88,47.0,2.88,30-60,Random Forest,µg/m³,22,Historical-date prediction,"Omex Eternity, Vrindavan - UPPCB",27.571409000000003,77.655757

@@ -1,0 +1,58 @@
+
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secret credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secret credentials
+.env
+*.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
+
+# Additional virtual environments
+.venv-1/
+.venv*/
+venv/
+
+# Trained machine learning models
+models/*.pkl
+models/*.joblib
+
+# Secret files
+*.env
+.env
+.env.*
+!.env.example

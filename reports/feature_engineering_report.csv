@@ -1,0 +1,10 @@
+metric,value
+Original station-day records,44779
+Calendar-expanded records,54563
+Rows with complete input features,15634
+Final training records,14609
+Total model features,27
+Total cities,5
+Total training stations,94
+Prediction feature rows,95
+Missing training values,0
