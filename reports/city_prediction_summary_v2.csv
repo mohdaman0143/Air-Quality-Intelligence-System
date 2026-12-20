@@ -1,0 +1,7 @@
+city,prediction_date,forecast_status,recommended_method,total_stations,average_current_pm25,average_predicted_pm25,average_optimized_pm25,minimum_predicted_pm25,maximum_predicted_pm25,average_predicted_change
+Agra,2026-12-01,Historical Forecast,Optimized Model,1,49.1,51.48,51.48,51.48,51.48,2.38
+Delhi,2026-03-26,Training-period Estimate,Optimized Model,1,82.1,75.9,75.9,75.9,75.9,-6.2
+Delhi,2026-06-13,Training-period Estimate,Optimized Model,1,54.0,56.5,56.5,56.5,56.5,2.5
+Delhi,2026-11-30,Historical Forecast,Optimized Model,2,122.5,125.29,125.29,109.41,141.16,2.79
+Delhi,2026-12-01,Historical Forecast,Optimized Model,18,173.18,168.72,168.72,100.68,234.59,-4.46
+Lucknow,2026-11-30,Historical Forecast,Optimized Model,1,138.0,140.25,140.25,140.25,140.25,2.25

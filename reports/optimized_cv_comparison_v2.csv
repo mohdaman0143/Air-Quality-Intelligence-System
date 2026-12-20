@@ -1,0 +1,4 @@
+model,cv_rmse
+Persistence Baseline,33.47230108927847
+Original Model,33.87999312792312
+Optimized Model,33.412632819916965

@@ -1,0 +1,7 @@
+{
+    "n_estimators": 300,
+    "max_depth": 7,
+    "min_samples_split": 6,
+    "min_samples_leaf": 4,
+    "max_features": 0.619248988951925
+}

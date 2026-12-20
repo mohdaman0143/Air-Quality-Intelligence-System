@@ -1,0 +1,25 @@
+station_id,city,last_observed_date,prediction_date,last_observed_pm25,optimized_prediction,baseline_prediction,predicted_pm25,model_name,recommended_method,unit,predicted_change,data_age_days,forecast_status,training_overlap
+6119272,Delhi,2026-03-25,2026-03-26,82.1,75.9005,82.1,75.9005,Random Forest (Pollution Only),Optimized Model,ug/m3,-6.1995,270,Training-period Estimate,True
+3409496,Delhi,2026-06-12,2026-06-13,54.0,56.4963,54.0,56.4963,Random Forest (Pollution Only),Optimized Model,ug/m3,2.4963,191,Training-period Estimate,True
+10900,Delhi,2026-11-29,2026-11-30,132.0,141.1642,132.0,141.1642,Random Forest (Pollution Only),Optimized Model,ug/m3,9.1642,21,Historical Forecast,False
+6299494,Delhi,2026-11-29,2026-11-30,113.0,109.4106,113.0,109.4106,Random Forest (Pollution Only),Optimized Model,ug/m3,-3.5894,21,Historical Forecast,False
+2456,Lucknow,2026-11-29,2026-11-30,138.0,140.2525,138.0,140.2525,Random Forest (Pollution Only),Optimized Model,ug/m3,2.2525,21,Historical Forecast,False
+228352,Agra,2026-11-30,2026-12-01,49.1,51.4767,49.1,51.4767,Random Forest (Pollution Only),Optimized Model,ug/m3,2.3767,20,Historical Forecast,False
+10484,Delhi,2026-11-30,2026-12-01,106.0,100.6753,106.0,100.6753,Random Forest (Pollution Only),Optimized Model,ug/m3,-5.3247,20,Historical Forecast,False
+10825,Delhi,2026-11-30,2026-12-01,98.2,108.2572,98.2,108.2572,Random Forest (Pollution Only),Optimized Model,ug/m3,10.0572,20,Historical Forecast,False
+10831,Delhi,2026-11-30,2026-12-01,155.0,157.9031,155.0,157.9031,Random Forest (Pollution Only),Optimized Model,ug/m3,2.9031,20,Historical Forecast,False
+2860223,Delhi,2026-11-30,2026-12-01,279.0,230.5155,279.0,230.5155,Random Forest (Pollution Only),Optimized Model,ug/m3,-48.4845,20,Historical Forecast,False
+4663956,Delhi,2026-11-30,2026-12-01,185.0,175.7273,185.0,175.7273,Random Forest (Pollution Only),Optimized Model,ug/m3,-9.2727,20,Historical Forecast,False
+4712609,Delhi,2026-11-30,2026-12-01,222.0,203.471,222.0,203.471,Random Forest (Pollution Only),Optimized Model,ug/m3,-18.529,20,Historical Forecast,False
+50,Delhi,2026-11-30,2026-12-01,194.0,181.8562,194.0,181.8562,Random Forest (Pollution Only),Optimized Model,ug/m3,-12.1438,20,Historical Forecast,False
+5586,Delhi,2026-11-30,2026-12-01,239.0,203.5605,239.0,203.5605,Random Forest (Pollution Only),Optimized Model,ug/m3,-35.4395,20,Historical Forecast,False
+5665,Delhi,2026-11-30,2026-12-01,116.0,113.8264,116.0,113.8264,Random Forest (Pollution Only),Optimized Model,ug/m3,-2.1736,20,Historical Forecast,False
+6105800,Delhi,2026-11-30,2026-12-01,299.0,234.5873,299.0,234.5873,Random Forest (Pollution Only),Optimized Model,ug/m3,-64.4127,20,Historical Forecast,False
+6125489,Delhi,2026-11-30,2026-12-01,166.0,201.7531,166.0,201.7531,Random Forest (Pollution Only),Optimized Model,ug/m3,35.7531,20,Historical Forecast,False
+6145551,Delhi,2026-11-30,2026-12-01,256.0,227.2034,256.0,227.2034,Random Forest (Pollution Only),Optimized Model,ug/m3,-28.7966,20,Historical Forecast,False
+6254594,Delhi,2026-11-30,2026-12-01,168.0,225.6092,168.0,225.6092,Random Forest (Pollution Only),Optimized Model,ug/m3,57.6092,20,Historical Forecast,False
+6356,Delhi,2026-11-30,2026-12-01,125.0,136.4841,125.0,136.4841,Random Forest (Pollution Only),Optimized Model,ug/m3,11.4841,20,Historical Forecast,False
+6938,Delhi,2026-11-30,2026-12-01,157.0,168.6583,157.0,168.6583,Random Forest (Pollution Only),Optimized Model,ug/m3,11.6583,20,Historical Forecast,False
+6988,Delhi,2026-11-30,2026-12-01,113.0,112.2663,113.0,112.2663,Random Forest (Pollution Only),Optimized Model,ug/m3,-0.7337,20,Historical Forecast,False
+8239,Delhi,2026-11-30,2026-12-01,123.0,140.2835,123.0,140.2835,Random Forest (Pollution Only),Optimized Model,ug/m3,17.2835,20,Historical Forecast,False
+8475,Delhi,2026-11-30,2026-12-01,116.0,114.33,116.0,114.33,Random Forest (Pollution Only),Optimized Model,ug/m3,-1.67,20,Historical Forecast,False

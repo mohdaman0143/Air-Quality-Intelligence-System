@@ -1,0 +1,66 @@
+
+name: Air Quality Automated Pipeline
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 1 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: air-quality-pipeline
+  cancel-in-progress: false
+
+jobs:
+  air-quality-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    env:
+      OPENAQ_API_KEY: ${{ secrets.OPENAQ_API_KEY }}
+      CLOUD_DATABASE_URL: ${{ secrets.CLOUD_DATABASE_URL }}
+      PYTHONUNBUFFERED: "1"
+      MPLBACKEND: Agg
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-pipeline.txt
+
+      - name: Create Directories
+        run: mkdir -p models logs reports
+
+      - name: Restore Model Cache
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: model-v2-${{ runner.os }}-${{ hashFiles('requirements-pipeline.txt', 'src/train_v2.py', 'src/tune_model_v2.py', 'data/processed/features_v2.csv') }}
+
+      - name: Prepare Models
+        run: |
+          if [ ! -f models/pm25_model_v2.pkl ] || [ ! -f models/pm25_model_optimized_v2.pkl ]; then
+            python src/train_v2.py
+            python src/tune_model_v2.py
+          fi
+
+      - name: Run Automated Pipeline
+        run: python src/run_pipeline.py
+
+      - name: Upload Pipeline Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-reports
+          path: reports/pipeline_execution_report.csv
+          retention-days: 7
