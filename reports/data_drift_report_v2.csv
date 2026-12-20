@@ -1,0 +1,25 @@
+feature,reference_records,recent_records,reference_mean,recent_mean,psi,ks_statistic,p_value,drift_status
+month_sin,12627,591,0.077,-0.8676,6.7914,0.9113,0.0,Significant Drift
+day_of_year,12627,591,189.4517,324.7851,6.3308,0.8426,0.0,Significant Drift
+month_cos,12627,591,-0.134,0.4941,5.2588,0.6349,0.0,Significant Drift
+month,12627,591,6.7481,10.9882,5.0301,0.8308,0.0,Significant Drift
+pm25_rolling_mean_14,12627,591,76.738,150.1694,2.5822,0.6292,0.0,Significant Drift
+pm25_lag_14,12627,591,78.5408,182.7658,2.5436,0.598,0.0,Significant Drift
+pm25_rolling_mean_7,12627,591,75.5148,136.3017,2.1514,0.5755,0.0,Significant Drift
+pm25_rolling_min_7,12627,591,49.9163,95.8904,2.0645,0.5682,0.0,Significant Drift
+pm25_lag_7,12627,591,77.3075,149.8272,1.8389,0.5417,0.0,Significant Drift
+pm25_rolling_max_7,12627,591,106.2999,181.3655,1.8213,0.5454,0.0,Significant Drift
+pm25_rolling_mean_3,12627,591,75.2176,134.4518,1.7664,0.5633,0.0,Significant Drift
+pm25,12627,591,75.4058,137.2599,1.6512,0.5433,0.0,Significant Drift
+pm25_lag_1,12627,591,75.1854,134.7973,1.5898,0.528,0.0,Significant Drift
+pm25_lag_3,12627,591,75.2522,133.7149,1.5693,0.5273,0.0,Significant Drift
+pm25_lag_2,12627,591,75.0617,131.2981,1.5441,0.5227,0.0,Significant Drift
+day,12627,591,15.6654,21.1523,1.0942,0.4412,0.0,Significant Drift
+pm25_rolling_std_7,12627,591,20.3541,30.9663,0.8481,0.3864,0.0,Significant Drift
+pm25_change_7,12627,591,-1.9017,-12.5673,0.4111,0.2584,0.0,Significant Drift
+pm25_change_1,12627,591,0.2204,2.4626,0.1464,0.1197,0.0,Moderate Drift
+weekday_cos,12627,591,-0.0148,-0.0882,0.0342,0.0583,0.0411,Stable
+day_of_week,12627,591,3.0571,3.1861,0.0341,0.0621,0.0247,Stable
+weekday_sin,12627,591,-0.0168,-0.0285,0.034,0.0406,0.3016,Stable
+year,12627,591,2025.425,2026.0,0.003,0.5719,0.0,Stable
+is_weekend,12627,591,0.293,0.2995,0.0,0.0065,1.0,Stable

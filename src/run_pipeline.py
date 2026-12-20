@@ -53,7 +53,7 @@ logger = logging.getLogger("air_quality_pipeline")
 # ==========================================
 # PIPELINE STEPS
 # ==========================================
-
+'''
 PIPELINE_STEPS = [
 
     (
@@ -77,6 +77,44 @@ PIPELINE_STEPS = [
     )
 
 ]
+'''
+
+
+
+PIPELINE_STEPS = [
+
+    (
+        "Advanced Feature Engineering",
+        "src/features_v2.py"
+    ),
+
+    (
+        "Optimized PM2.5 Prediction",
+        "src/predict_v2.py"
+    ),
+
+    (
+        "Model Monitoring and Data Drift",
+        "src/monitor_model.py"
+    ),
+
+    (
+        "Cloud Database Connection",
+        "src/cloud_database.py"
+    ),
+
+    (
+        "Cloud Database Migration",
+        "src/migrate_cloud_data.py"
+    ),
+
+    (
+        "Cloud Monitoring Upload",
+        "src/upload_monitoring.py"
+    )
+
+]
+
 
 # ==========================================
 # VALIDATE PIPELINE FILES
@@ -217,7 +255,8 @@ def main():
 
     if not args.upload:
 
-        steps = steps[:-1]
+       # steps = steps[:-1]
+        steps = steps[:-2]
 
         logger.info(
             "Cloud upload disabled. "

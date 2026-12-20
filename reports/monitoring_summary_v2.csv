@@ -1,0 +1,2 @@
+monitoring_time,total_features,stable_features,moderate_drift_features,significant_drift_features,insufficient_data_features,model_rmse,baseline_rmse,latest_observation,data_age_days,monitoring_status
+2026-12-20T16:48:50.620968+00:00,24,5,1,18,0,39.0895,34.5612,2026-11-30,20,Review Required

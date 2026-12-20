@@ -12,3 +12,4 @@ lightgbm
 optuna
 joblib
 matplotlib
+scipy
