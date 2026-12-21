@@ -24,6 +24,9 @@ jobs:
       PYTHONUNBUFFERED: "1"
       MPLBACKEND: Agg
 
+
+      
+
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -55,7 +58,7 @@ jobs:
           fi
 
       - name: Run Automated Pipeline
-        run: python src/run_pipeline.py
+        run: python src/run_pipeline.py --upload
 
       - name: Upload Pipeline Reports
         if: always()
@@ -64,3 +67,5 @@ jobs:
           name: pipeline-reports
           path: reports/pipeline_execution_report.csv
           retention-days: 7
+
+        
