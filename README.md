@@ -445,12 +445,62 @@ http://127.0.0.1:8000/docs
 
 ## 📸 Dashboard Screenshots
 
-Version 2 dashboard screenshots will be added
-after final visual verification.
+Air Quality Intelligence System V2.0
 
-The live dashboard is available here:
+### Overview
 
-https://air-quality-intelligence-v2.streamlit.app
+![Overview](screenshots/v2/01_overview.png)
+
+---
+
+### Pollution Analysis
+
+![Pollution Analysis](screenshots/v2/02_pollution_analysis.png)
+
+---
+
+### Weather Analysis
+
+![Weather Analysis](screenshots/v2/03_weather_analysis.png)
+
+---
+
+### Station Map
+
+![Station Map](screenshots/v2/04_station_map.png)
+
+---
+
+### Pm2 5 Prediction
+
+![Pm2 5 Prediction](screenshots/v2/05_pm2_5_prediction.png)
+
+---
+
+### Model Performance
+
+![Model Performance](screenshots/v2/06_model_performance.png)
+
+---
+
+### Data Drift Monitoring
+
+![Data Drift Monitoring](screenshots/v2/07_data_drift_monitoring.png)
+
+---
+
+### Pipeline Status
+
+![Pipeline Status](screenshots/v2/08_pipeline_status.png)
+
+---
+
+### About Project
+
+![About Project](screenshots/v2/09_about_project.png)
+
+---
+
 
 ## 🔒 Security Practices
 
